@@ -536,7 +536,7 @@ using GTA.Native;
         private string GetPedForVehicleAndZone(string vehicleName, string zoneName)
         {
             if (zoneName.Equals("BlaineParkRanger", StringComparison.OrdinalIgnoreCase))
-                return "s_m_m_ranger_01";
+                return "s_m_y_ranger_01";
 
             if (zoneName.Equals("LSWestSheriffRanger", StringComparison.OrdinalIgnoreCase))
             {
@@ -545,7 +545,7 @@ using GTA.Native;
                 {
                     // If vehicle is in CopVehicles list, use ranger ped
                     if (Array.Exists(settings.CopVehicles, v => v == vehicleName))
-                        return "s_m_m_ranger_01";
+                        return "s_m_y_ranger_01";
 
                     // If vehicle is in SheriffVehicles list, use sheriff ped
                     if (Array.Exists(settings.SheriffVehicles, v => v == vehicleName))
@@ -557,7 +557,7 @@ using GTA.Native;
                 }
 
                 // Fallback to ranger for this zone
-                return "s_m_m_ranger_01";
+                return "s_m_y_ranger_01";
             }
 
             // Default logic for other zones
